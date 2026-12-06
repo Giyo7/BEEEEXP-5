@@ -1,8 +1,7 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
 | **Name:** |LINCE GIYO L| **Reg. No.:** |212225100023|
-|---|---|---|---|
-| **Date:** |06-12-2026| 
+
 
 ---
 
